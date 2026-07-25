@@ -44,7 +44,7 @@
   }
 
   .reveal {
-    opacity: 0;
+    opacity: 1;
   }
 
   .reveal.is-visible {
@@ -94,4 +94,15 @@
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #3a4562;
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
